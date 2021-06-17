@@ -25,7 +25,7 @@ Se seguirá una construcción basada en casos de uso por actores los cuales se p
 * [CU-T-2 Editar los datos del servicio](https://drive.google.com/file/d/1uegveDXCfvodMfH-gm3waPUfs92J96lq/view?usp=sharing)
 * [CU-T-3 Eliminar Servicio](https://drive.google.com/file/d/1lOWfKK3NyEvXDyKsPnPEsfyyhBamV-Lj/view?usp=sharing)
 * [CU-T-4 Registrar servicio ](https://drive.google.com/file/d/19uGkQo7ZB7Jh6RkV9O8aYjMiY-CiEd61/view?usp=sharing)
-* [CU-T-5 Cancelar pedido de servicio](https://drive.google.com/file/d/1oogf6W8uz_rLr9G8oaUPNw5jThlF3SO9/view?usp=sharing)
+* [CU-T-5 Cancelar solicitud recibida](https://drive.google.com/file/d/1oogf6W8uz_rLr9G8oaUPNw5jThlF3SO9/view?usp=sharing)
 * [CU-T-6 Calificar cliente](https://drive.google.com/file/d/12ms5fb-HeX6MENoiqv6CZ6c5KKFne1lO/view?usp=sharing)
 * [CU-T-7 Aceptar solicitud de servicio](https://drive.google.com/file/d/1xUP8DzjzOctZLMj1QZ6Hb1U4UpXHSocD/view?usp=sharing)
 * [CU-T-8 Consultar solicitudes](https://drive.google.com/file/d/1KhkV7rRP4n6qyHLbhcY4tBVY75AYbp2n/view?usp=sharing)
